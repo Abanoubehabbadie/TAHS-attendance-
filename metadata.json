@@ -1,0 +1,5 @@
+{
+  "name": "Student Attendance Tracker",
+  "description": "An application for instructors to track student attendance, generate reports, and manage absence notifications. It features AI-powered report summarization and automated alerts for excessive absences.",
+  "requestFramePermissions": []
+}
